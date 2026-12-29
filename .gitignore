@@ -1,0 +1,10 @@
+node_modules/
+dist/
+Rhine-local-*/
+Rhine-Lab-Codex-Theme*/
+*.zip
+*.exe
+*.log
+.env*
+.DS_Store
+Thumbs.db

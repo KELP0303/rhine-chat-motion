@@ -1,0 +1,15 @@
+{
+  "VERSION": "1ec4fab0d8dd5eafef82e67f61a35c03ee994988a5293e17cf3d3e97c3511847",
+  "scripts/build.ps1": "8b076f64993b68b4c139ee4ffb6fb3ea9c6b4246837f54e92542a85b8f84b1ac",
+  "scripts/entry.ps1": "f9f3fe238b72f05b4b8478024148b521e4f6b883f1be9d5eb0345440204394df",
+  "runtime/package-common.ps1": "aad3855e518a90767236134096db35664bbfb9416b875bab519396b5f6295cc2",
+  "runtime/Manager.cs": "d3e48edfdf4016bdba7ca5af6f3bd4b8b1b62ace0e877a96c36f3a6bc526e35c",
+  "runtime/install.ps1": "3b0f6bd9ffa90c4afcf780e404f7d671007419419b068e6ce5ab4597cb079b5f",
+  "runtime/vendor/config-utf8.ps1": "fbe45af7c3071ade613ec9d12aae7b72e15e7a8f6610237976b6e1644d9d56f4",
+  "runtime/vendor/common-windows.ps1": "084e1ffb371715532a3d8626f251ac6295e73353a68cc40994eac832e2e6a25f",
+  "runtime/renderer.js": "f303aa99f77652ab76a8d5cb45d605b1137fd7e3c8d7f6901a5e91a6390ee8d0",
+  "runtime/engine.mjs": "93f8033c7d48b32648f5cff02e52ef992afcb303bc9900d887cd945eef048d7e",
+  "runtime/art.mjs": "ffdc37748022ddab039dea8af5505e257db8665b3dda325ff9c3b5b537126f1f",
+  "runtime/assets/theme.css": "3d861472be497ddbbd7b39122f78d4afd6f76b9a65d8811aa42edb783c5bdb52",
+  "runtime/install-core.ps1": "46c7e07edcde1306d1c9a779beaf25ad9ff230cf61cfea08acb0dc049377d0df"
+}
